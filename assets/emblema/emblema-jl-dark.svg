@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" fill="none">
+  <circle cx="110" cy="110" r="103" stroke="#B8C0CC" stroke-width="1.6"/>
+  <circle cx="110" cy="110" r="95" stroke="#343B49" stroke-width="0.8" opacity="0.85"/>
+  <rect x="105" y="2"  width="10" height="10" stroke="#B8C0CC" stroke-width="1.1" transform="rotate(45 110 7)"/>
+  <rect x="105" y="208" width="10" height="10" stroke="#B8C0CC" stroke-width="1.1" transform="rotate(45 110 213)"/>
+  <text x="110" y="132" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="64" fill="#F0EEE9" letter-spacing="2">JL</text>
+  <line x1="62" y1="150" x2="158" y2="150" stroke="#343B49" stroke-width="0.8" opacity="0.8"/>
+  <text x="110" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="11" letter-spacing="4" fill="#B8C0CC">JOHAN</text>
+</svg>
